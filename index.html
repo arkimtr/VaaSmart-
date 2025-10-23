@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VaaSmart — Style for Everyone</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- 🌟 Custom Global Background Style for the VaaSmart Website -->
+  <style> 
+    /* 🌟 Global Background Style for the VaaSmart Website */
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxMSEhUTExMWFRUVFRUVFxUXFxYXFxcVFRUWFhUVFRYYHSggGBolHRUVITEhJSkrLi4uFx8zODMtNygtLisB...') 
+        no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    /* Optional overlay to make text more readable */
+    header {
+      background-color: rgba(0, 0, 0, 0.4);
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50 font-sans">
+  <nav class="bg-blue-600 text-white sticky top-0">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="font-bold text-xl">VaaSmart</div>
+        <div class="text-sm opacity-90">Style for Everyone</div>
+      </div>
+      <div class="space-x-6">
+        <a href="index.html" class="hover:underline">Home</a>
+        <a href="products.php?cat=Men" class="hover:underline">Men</a>
+        <a href="products.php?cat=Women" class="hover:underline">Women</a>
+        <a href="products.php?cat=Children" class="hover:underline">Children</a>
+        <a href="products.php?cat=Shoes" class="hover:underline">Shoes</a>
+        <a href="cart.php" class="hover:underline">Cart</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="bg-[url('https://images.unsplash.com/photo-1520975914563-0b0363f4b3f9?q=80&w=1400&auto=format&fit=crop&s=...')] bg-cover bg-center py-28">
+    <div class="max-w-6xl mx-auto px-6 text-center text-white">
+      <h1 class="text-4xl md:text-5xl font-extrabold">Your Fashion. Your Style. Delivered.</h1>
+      <p class="mt-4 text-lg">Trendy shoes and clothes for men, women and children — M-Pesa & card payments.</p>
+      <div class="mt-6 space-x-3">
+        <a href="products.php" class="px-6 py-3 bg-white text-blue-600 rounded-lg font-semibold">Shop Now</a>
+        <a href="products.php?cat=Shoes" class="px-6 py-3 bg-blue-500 text-white rounded-lg">Shop Shoes</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-6 py-12">
+    <section>
+      <h2 class="text-2xl font-semibold mb-4">Featured Categories</h2>
+      <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-6">
+        <a href="products.php?cat=Women" class="block bg-white p-6 rounded-lg shadow text-center">Women</a>
+        <a href="products.php?cat=Men" class="block bg-white p-6 rounded-lg shadow text-center">Men</a>
+        <a href="products.php?cat=Children" class="block bg-white p-6 rounded-lg shadow text-center">Children</a>
+        <a href="products.php?cat=Shoes" class="block bg-white p-6 rounded-lg shadow text-center">Shoes</a>
+      </div>
+    </section>
+
+    <section class="mt-12">
+      <h2 class="text-2xl font-semibold mb-4">Why VaaSmart?</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="p-6 bg-white rounded shadow">Fast Nairobi delivery & countrywide shipping</div>
+        <div class="p-6 bg-white rounded shadow">Secure payments: M-Pesa, Visa & Mastercard</div>
+        <div class="p-6 bg-white rounded shadow">Easy returns & 24/7 support</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-gray-100 text-center py-6">
+    <div class="max-w-6xl mx-auto px-6">
+      © 2025 VaaSmart. Made with 💙 in Kenya.
+    </div>
+  </footer>
+</body>
+</html>
+
+
+
+
